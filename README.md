@@ -1,6 +1,10 @@
 # A-Frame scene template
 
-A minimal A-Frame scene to start from: an environment and a camera, no assets.
+A minimal A-Frame scene to start from: an environment, a camera, and one box.
+
+- `index.html`: the page, with the environment and camera.
+- `scene.html`: the scene content, loaded into the page by `components/load-fragment.js`. Edit the scene here.
+- `components/`: small A-Frame components (`start-experience`, `linear-animation`, `load-fragment`).
 
 ## Edit the scene
 
