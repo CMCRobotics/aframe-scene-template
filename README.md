@@ -20,7 +20,7 @@ The Inspector saves to `save` on the editor server, which is set in `index.html`
 This template is meant to be used with [live-git-server](https://gitlab.cern.ch/cmcrobotics/live-git-server). The editor saves your changes to it. Pushes go to:
 
 ```
-https://cmc-live.app.cern.ch/git/<user>/<project>.git
+https://<git-server-host>/git/<user>/<project>.git
 ```
 
 Set that push URL as `GIT_REMOTE_URL` in the editor's `.env`. Publishing needs a token for the user, set as `GIT_AUTH_TOKEN`.
