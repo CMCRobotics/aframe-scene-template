@@ -17,13 +17,7 @@ The Inspector saves to `save` on the editor server, which is set in `index.html`
 
 ## Use it with live-git-server
 
-This template is meant to be used with [live-git-server](https://gitlab.cern.ch/cmcrobotics/live-git-server). That server is a git server that publishes each pushed repo as a live web page. The editor saves your changes to it, and the scene is then visible to anyone at a URL like:
-
-```
-https://cmc-live.app.cern.ch/live/<user>/<project>/index.html
-```
-
-Pushes go to:
+This template is meant to be used with [live-git-server](https://gitlab.cern.ch/cmcrobotics/live-git-server). The editor saves your changes to it. Pushes go to:
 
 ```
 https://cmc-live.app.cern.ch/git/<user>/<project>.git
